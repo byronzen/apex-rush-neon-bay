@@ -1,0 +1,157 @@
+{
+  "voices": {
+    "akai": { "voice_id": "No3kTHIcxiMawVDYwbmo", "name": "Aaron S (Northeast CN male)", "role": "male_commentator" },
+    "xiaoli": { "voice_id": "ncfVpckS6VF8edUd8USJ", "name": "Lily Xu (Sweet & Energetic CN female)", "role": "female_commentator" },
+    "linyu": { "voice_id": "JDIfppViXxmcW0VYoUKL", "name": "Tommy (Clean & Assertive)", "role": "racer" },
+    "susa": { "voice_id": "cAPGttfVlSdlJRmbkm76", "name": "Mira (Intelligent, Crisp)", "role": "racer" },
+    "luchen": { "voice_id": "GDkU3UKnKwSDuqAcBGgF", "name": "wade02 (Deep Magnetic Male)", "role": "racer" },
+    "aye": { "voice_id": "PrVJber2pBJ1fsSkDgeo", "name": "Nostos (Clear Natural Male)", "role": "racer" },
+    "xiaoman": { "voice_id": "lkK6X9yp6sIA3vecwS2p", "name": "Hou Xiaohou (Energetic Young Male)", "role": "racer" }
+  },
+  "commentary_pairs": [
+    {
+      "id": "start_01", "trigger": "start",
+      "a": { "clip": "comm_start_01_a", "speaker": "akai", "prompt": "[excited] 哎呀妈呀各位老铁！霓虹湾发车灯亮了，今儿这油门谁先怂谁买单！" },
+      "b": { "clip": "comm_start_01_b", "speaker": "xiaoli", "prompt": "[laughs, teasing] 凯哥你可别奶了，上次你押谁赢，谁三秒就吻墙去了！" }
+    },
+    {
+      "id": "start_02", "trigger": "start",
+      "a": { "clip": "comm_start_02_a", "speaker": "xiaoli", "prompt": "[excited] 欢迎收看极速霓虹湾！阿凯，猜猜今天谁能把底盘完整开到终点？" },
+      "b": { "clip": "comm_start_02_b", "speaker": "akai", "prompt": "[chuckles] 那必须咱主角啊！不过后面这三位老六，可个顶个不讲武德！" }
+    },
+    {
+      "id": "loop_01", "trigger": "s2_enter",
+      "a": { "clip": "comm_loop_01_a", "speaker": "akai", "prompt": "[surprised] 卧槽快看前面！三连超级过山车大回环，这设计师是把游乐场焊海上了吧？" },
+      "b": { "clip": "comm_loop_01_b", "speaker": "xiaoli", "prompt": "[amused] 别光顾着喊啊，倒挂一百八十度的时候，记得提醒选手抓紧方向盘别把午饭甩出来！" }
+    },
+    {
+      "id": "loop_02", "trigger": "s2_invert",
+      "a": { "clip": "comm_loop_02_a", "speaker": "xiaoli", "prompt": "[excited] 哇塞整台车头朝下贴顶狂飙！海面就在脑瓜顶上转，这压迫感直接拉满！" },
+      "b": { "clip": "comm_loop_02_b", "speaker": "akai", "prompt": "[laughs] 牛顿看了都得连夜改教材，咱这车轮子跟抹了五零二强力胶似的！" }
+    },
+    {
+      "id": "loop_03", "trigger": "s2_launch",
+      "a": { "clip": "comm_loop_03_a", "speaker": "akai", "prompt": "[excited] 起飞了起飞了！带着烈焰尾巴从第三圈顶上直接干穿天桥！" },
+      "b": { "clip": "comm_loop_03_b", "speaker": "xiaoli", "prompt": "[gasps, delighted] 妈呀这抛物线也太帅了吧！落地稳得像教科书，给摄影师加鸡腿！" }
+    },
+    {
+      "id": "ring_01", "trigger": "s3_enter",
+      "a": { "clip": "comm_ring_01_a", "speaker": "akai", "prompt": "[excited] 前方高能！海面上飘着一整排无敌风火轮大火圈，这是哪吒来当赛道总监了？" },
+      "b": { "clip": "comm_ring_01_b", "speaker": "xiaoli", "prompt": "[teasing] 瞅你那没见过世面的样！冲进去连穿五个火圈，空喷按准了直接帅炸屏幕！" }
+    },
+    {
+      "id": "ring_02", "trigger": "s3_rings",
+      "a": { "clip": "comm_ring_02_a", "speaker": "xiaoli", "prompt": "[excited] 一连穿！火花四溅全屏拉丝，这特效我鸡皮疙瘩都起来了！" },
+      "b": { "clip": "comm_ring_02_b", "speaker": "akai", "prompt": "[laughs] 哎呀烤全车没烤熟，反倒把氮气点着了！这波飞天操作必须给满分！" }
+    },
+    {
+      "id": "ring_03", "trigger": "s3_land",
+      "a": { "clip": "comm_ring_03_a", "speaker": "akai", "prompt": "[amused] 漂亮！穿过最后一个火圈精准靶心落地，连桥上灯笼都给震颤了！" },
+      "b": { "clip": "comm_ring_03_b", "speaker": "xiaoli", "prompt": "[sarcastic] 少吹彩虹屁，后面暴风雨工业区正磨刀霍霍等他呢，好戏才刚开始！" }
+    },
+    {
+      "id": "storm_01", "trigger": "s4_enter",
+      "a": { "clip": "comm_storm_01_a", "speaker": "xiaoli", "prompt": "[dramatic] 天说黑就黑，暴雨哗哗砸下来了！大铁锤、喷火阵、激光塔全在前方蹲坑！" },
+      "b": { "clip": "comm_storm_01_b", "speaker": "akai", "prompt": "[chuckles] 这哪是赛车啊，这简直是大型铁人三项加荒野求生，雨刮器都要抡冒烟了！" }
+    },
+    {
+      "id": "storm_02", "trigger": "s4_dodge",
+      "a": { "clip": "comm_storm_02_a", "speaker": "akai", "prompt": "[impressed] 哎哟这波扭腰走位够骚啊，贴着大铁锤边儿擦过去的，漆都没掉一块！" },
+      "b": { "clip": "comm_storm_02_b", "speaker": "xiaoli", "prompt": "[laughs, teasing] 那是人家技术硬，换你上去开，现在车顶早被砸成敞篷版了！" }
+    },
+    {
+      "id": "storm_03", "trigger": "thunder",
+      "a": { "clip": "comm_storm_03_a", "speaker": "akai", "prompt": "[surprised] 哎呀妈呀这大闪电差点劈我麦上！老天爷也跟着凑热闹抢镜呢？" },
+      "b": { "clip": "comm_storm_03_b", "speaker": "xiaoli", "prompt": "[amused] 别抖啦凯哥！雷声一响镜头贼带感，就看谁心理素质过硬不手滑！" }
+    },
+    {
+      "id": "water_01", "trigger": "s5_water",
+      "a": { "clip": "comm_water_01_a", "speaker": "xiaoli", "prompt": "[excited] 水翼展开！跑车秒变海上快艇，这一脚浪花拍得比空调还解暑！" },
+      "b": { "clip": "comm_water_01_b", "speaker": "akai", "prompt": "[laughs] 陆地飙完海上漂，买一台车享两种快乐，这性价比给老铁整明白了！" }
+    },
+    {
+      "id": "water_02", "trigger": "s5_exit",
+      "a": { "clip": "comm_water_02_a", "speaker": "akai", "prompt": "[excited] 出水跳台冲上来咯！甩干一身海水，准备进最终雷暴跨海大桥！" },
+      "b": { "clip": "comm_water_02_b", "speaker": "xiaoli", "prompt": "[confident] 胜负就在最后七百米，谁手里的氮气攒得够狠，谁就能笑到最后！" }
+    },
+    {
+      "id": "final_01", "trigger": "s6_enter",
+      "a": { "clip": "comm_final_01_a", "speaker": "akai", "prompt": "[excited] 最后一段雷暴跨海桥！全员油门焊死，这会儿谁松脚谁就是给对手送温暖！" },
+      "b": { "clip": "comm_final_01_b", "speaker": "xiaoli", "prompt": "[excited] 终点线就在前面闪烁！闪电配霓虹，冲啊冲啊直接把表底拉爆！" }
+    },
+    {
+      "id": "final_02", "trigger": "s6_close",
+      "a": { "clip": "comm_final_02_a", "speaker": "xiaoli", "prompt": "[excited] 差距就差几个车身！别回头看，氮气全交顶过去就赢了！" },
+      "b": { "clip": "comm_final_02_b", "speaker": "akai", "prompt": "[laughs, excited] 我的天心脏都要蹦嗓子眼了，今晚的冠军悬念拉满到最后一秒！" }
+    },
+    {
+      "id": "hit_01", "trigger": "hit",
+      "a": { "clip": "comm_hit_01_a", "speaker": "akai", "prompt": "[laughs, teasing] 嚯！这一击结结实实挨了个满怀，保险公司看了都连夜拉黑！" },
+      "b": { "clip": "comm_hit_01_b", "speaker": "xiaoli", "prompt": "[amused] 哎呀你嘴下留点德吧！好在咱车架够硬，抖抖灰还能接着追！" }
+    },
+    {
+      "id": "hit_02", "trigger": "hit",
+      "a": { "clip": "comm_hit_02_a", "speaker": "xiaoli", "prompt": "[gasps, laughs] 哎哟喂！刚才那是拿脸接技能吗？这波反向走位给我整不会了！" },
+      "b": { "clip": "comm_hit_02_b", "speaker": "akai", "prompt": "[chuckles] 没事没事，战略性降速观察地形！把油门踩回来，三秒又是一条好汉！" }
+    },
+    {
+      "id": "overtake_01", "trigger": "overtake_up",
+      "a": { "clip": "comm_overtake_01_a", "speaker": "akai", "prompt": "[excited] 漂亮！内线一脚地板油直接硬超，顺手还请人家吃了一嘴尾气！" },
+      "b": { "clip": "comm_overtake_01_b", "speaker": "xiaoli", "prompt": "[delighted] 这波超车干脆利落！对面后视镜都还没看清呢，人已经绝尘而去了！" }
+    },
+    {
+      "id": "overtake_02", "trigger": "overtake_down",
+      "a": { "clip": "comm_overtake_02_a", "speaker": "xiaoli", "prompt": "[teasing] 哎哟喂刚夸两句就被反超啦？阿凯你这毒奶嘴能不能先贴条胶带？" },
+      "b": { "clip": "comm_overtake_02_b", "speaker": "akai", "prompt": "[laughs] 关我啥事啊！那是让对手先爽两秒，憋个大氮气马上反杀回去！" }
+    },
+    {
+      "id": "drift_01", "trigger": "boost",
+      "a": { "clip": "comm_drift_01_a", "speaker": "akai", "prompt": "[impressed] 哇这漂移拉烟太丝滑了！轮胎擦出火星子，出弯小喷直接起飞！" },
+      "b": { "clip": "comm_drift_01_b", "speaker": "xiaoli", "prompt": "[delighted] 这手感确实顶，行云流水一点不拖泥带水，年轻车手就是敢拼！" }
+    },
+    {
+      "id": "parry_01", "trigger": "parry",
+      "a": { "clip": "comm_parry_01_a", "speaker": "xiaoli", "prompt": "[excited] 哇塞！完美漂移格挡！红光锁定直接反手弹飞，顺带白嫖一波加速！" },
+      "b": { "clip": "comm_parry_01_b", "speaker": "akai", "prompt": "[laughs] 啥叫神仙反应啊？对手瞄半天，结果给他做了嫁衣，气得方向盘都要咬碎了！" }
+    },
+    {
+      "id": "sabotage_01", "trigger": "sabotage",
+      "a": { "clip": "comm_sabotage_01_a", "speaker": "akai", "prompt": "[laughs] 哈哈偷袭得手！道具往后一甩，后面那哥们直接原地表演陀螺转圈！" },
+      "b": { "clip": "comm_sabotage_01_b", "speaker": "xiaoli", "prompt": "[amused] 啧啧啧，赛场上果然没有友谊，只有相爱相杀和精准补刀！" }
+    },
+    {
+      "id": "banter_01", "trigger": "banter",
+      "a": { "clip": "comm_banter_01_a", "speaker": "akai", "prompt": "[amused] 小梨你说，咱们天天坐解说席喊破嗓子，啥时候也能下去开两圈过过瘾？" },
+      "b": { "clip": "comm_banter_01_b", "speaker": "xiaoli", "prompt": "[laughs, teasing] 得了吧你，就你那科目二倒库都压线的水平，下去那叫给路障送业绩！" }
+    },
+    {
+      "id": "banter_02", "trigger": "banter",
+      "a": { "clip": "comm_banter_02_a", "speaker": "xiaoli", "prompt": "[playful] 看这海湾夜景加暴雨霓虹，其实挺浪漫的，前提是不被天降陨石砸脑袋！" },
+      "b": { "clip": "comm_banter_02_b", "speaker": "akai", "prompt": "[laughs] 确实，别人约会看烟花，咱霓虹湾选手约会看谁先冲过终点线！" }
+    },
+    {
+      "id": "banter_03", "trigger": "banter",
+      "a": { "clip": "comm_banter_03_a", "speaker": "akai", "prompt": "[excited] 屏幕前的朋友手心出汗没？握紧方向别手抖，这节奏一上头根本停不下来！" },
+      "b": { "clip": "comm_banter_03_b", "speaker": "xiaoli", "prompt": "[cheerful] 没错！听咱俩唠嗑还不耽误你漂移超车，稳住心态，冠军奖杯正朝你招手呢！" }
+    },
+    {
+      "id": "fourth_01", "trigger": "fourth_podium",
+      "a": { "clip": "comm_fourth_01_a", "speaker": "akai", "prompt": "[laughs] 哎呀差一点点上领奖台！没事老铁，第四名视野最好，免费前排看别人合影！" },
+      "b": { "clip": "comm_fourth_01_b", "speaker": "xiaoli", "prompt": "[teasing, cheerful] 哈哈别扎心啦！赶紧再来一局，下把必须把 C 位奖杯抢回来！" }
+    }
+  ],
+  "racer_rank_speeches": [
+    { "clip": "voice_rank2_linyu",   "speaker": "linyu",   "rank": 2, "prompt": "[chuckles, confident] 亚军？行吧，今晚先让你半个车身，下一圈我连本带利赢回来。" },
+    { "clip": "voice_rank3_linyu",   "speaker": "linyu",   "rank": 3, "prompt": "[relaxed, amused] 季军也不错，权当给双涡轮热个身，下次别指望我留手。" },
+    { "clip": "voice_rank2_susa",    "speaker": "susa",    "rank": 2, "prompt": "[confident] 切，差一步拿第一而已！把冠军奖杯擦亮点，下一场归我苏飒。" },
+    { "clip": "voice_rank3_susa",    "speaker": "susa",    "rank": 3, "prompt": "[playful] 站上领奖台还算过关，不过季军可配不上我的炽红宽体，下把见真章！" },
+    { "clip": "voice_win_luchen",    "speaker": "luchen",  "rank": 1, "prompt": "[calm, confident] 节奏全在我掌控之中，霓虹湾的冠军宝座，从来没有悬念。" },
+    { "clip": "voice_rank2_luchen",  "speaker": "luchen",  "rank": 2, "prompt": "[calm] 亚军？呵，有意思。看来我得重新评估你的弯道数据了。" },
+    { "clip": "voice_rank3_luchen",  "speaker": "luchen",  "rank": 3, "prompt": "[calm, cool] 季军算是底线，今天的风浪有点吵，下一局我不会再给机会。" },
+    { "clip": "voice_rank2_aye",     "speaker": "aye",     "rank": 2, "prompt": "[laughs, excited] 哈哈第二名也爽翻啦！等我回去把涡轮再调狠一点，下把掀翻全场！" },
+    { "clip": "voice_rank3_aye",     "speaker": "aye",     "rank": 3, "prompt": "[laughs, cheerful] 季军到位！过山车和火圈太带劲了，管他第几，玩得过瘾才最值！" },
+    { "clip": "voice_win_xiaoman",   "speaker": "xiaoman", "rank": 1, "prompt": "[excited, laughs] 哇塞！我居然真的悄悄逆袭拿了冠军？快快快，必须比个耶拍照发朋友圈！" },
+    { "clip": "voice_rank2_xiaoman", "speaker": "xiaoman", "rank": 2, "prompt": "[surprised, happy] 哎呀妈呀我拿亚军了！原本只想平安完赛，这波直接超额完成任务！" },
+    { "clip": "voice_rank3_xiaoman", "speaker": "xiaoman", "rank": 3, "prompt": "[relieved, happy] 呼，稳稳蹭上季军领奖台！心脏还在狂跳，能和各位大神合影太值啦！" }
+  ]
+}

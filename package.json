@@ -1,0 +1,34 @@
+{
+  "name": "apex-rush-neon-bay",
+  "version": "3.1.0",
+  "description": "《极速破界：霓虹湾 / Apex Rush: Neon Bay》— 3D 霓虹海岸街机竞速游戏（Three.js r174 WebGL2 × Blender 5.3 × 多模态 AI 生产管线作品集）",
+  "license": "MIT",
+  "author": "byronzen",
+  "homepage": "https://byronzen.github.io/apex-rush-neon-bay/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/byronzen/apex-rush-neon-bay.git"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --experimental-strip-types ./node_modules/vite/bin/vite.js --configLoader native",
+    "build": "node --experimental-strip-types ./node_modules/vite/bin/vite.js build --configLoader native",
+    "preview": "node --experimental-strip-types ./node_modules/vite/bin/vite.js preview --configLoader native",
+    "typecheck": "node ./node_modules/typescript/bin/tsc --noEmit",
+    "sim": "node --experimental-strip-types tests/sim.test.ts",
+    "gate:assets": "python -X utf8 -B tests/verify_manifest.py",
+    "self-test": "node scripts/play-local.mjs --self-test",
+    "verify": "npm run typecheck && npm run sim && npm run build",
+    "capture": "node tests/capture.mjs"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.174.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.2.0"
+  }
+}

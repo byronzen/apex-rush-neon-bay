@@ -1,0 +1,17 @@
+node_modules/
+dist/
+/screenshots/
+reference/
+reference2/
+records/
+release/
+docs/evidence/
+art-src/*
+!art-src/voice_scripts_v3.json
+HANDOFF.md
+PROMPT.md
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
